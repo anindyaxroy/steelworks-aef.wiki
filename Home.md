@@ -17,6 +17,6 @@ defining North Star architecture targets, and planning phased migrations.
 Built for a steel manufacturing transformation scenario.
 
 ## Live Demo
-- Frontend: https://your-frontend-url.railway.app
-- API health: https://your-backend-url.railway.app/api/health
-- GitHub: https://github.com/YOUR-USERNAME/steelworks-aef
+- Frontend: https://steelworks-aef-1.onrender.com/dashboard
+- API health: https://steelworks-aef-backend.onrender.com/api/health
+- GitHub: https://github.com/anindyaxroy/steelworks-aef
